@@ -1,1 +1,4 @@
-Welcome to the bombing wiki!
+## Bombing
+
+
+![画像の説明](wiki/plan.jpg)
